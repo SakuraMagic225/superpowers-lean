@@ -1,0 +1,24 @@
+{
+  "name": "superpowers-lean",
+  "version": "0.1.0",
+  "description": "A risk-based, lower-overhead derivative of the Superpowers development workflow.",
+  "author": {
+    "name": "Community derivative"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Superpowers Lean",
+    "shortDescription": "Risk-aware planning, testing, debugging, and verification.",
+    "longDescription": "A community derivative that keeps Superpowers engineering principles while scaling process depth to task risk.",
+    "developerName": "Community derivative",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Use the lightest workflow that safely fits this task."
+  }
+}
